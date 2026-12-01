@@ -1,23 +1,9 @@
 {
-  "updated_at": "30/11/2026 19:39:02",
-  "total_scanned": 10,
+  "updated_at": "01/12/2026 09:31:27",
+  "total_scanned": 13,
   "results": [
     {
-      "match": "Predators vs Senators",
-      "league": "NHL",
-      "time": "18:00 UTC",
-      "cote": 1.38,
-      "score": 88.0,
-      "status": "PÉPITE VALIDÉE (TIER 1)",
-      "motifs": [
-        "Indicateurs cliniques validés"
-      ],
-      "stake_pct": 15,
-      "gardien": "Titulaire confirmé",
-      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
-    },
-    {
-      "match": "Rangers vs Hurricanes",
+      "match": "Red Wings vs Flames",
       "league": "NHL",
       "time": "00:00 UTC",
       "cote": 1.38,
@@ -31,7 +17,7 @@
       "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
     },
     {
-      "match": "Penguins vs Blue Jackets",
+      "match": "Islanders vs Panthers",
       "league": "NHL",
       "time": "00:00 UTC",
       "cote": 1.38,
@@ -45,7 +31,21 @@
       "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
     },
     {
-      "match": "Maple Leafs vs Flyers",
+      "match": "Capitals vs Canucks",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Devils vs Sharks",
       "league": "NHL",
       "time": "00:30 UTC",
       "cote": 1.38,
@@ -59,9 +59,9 @@
       "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
     },
     {
-      "match": "Jets vs Blackhawks",
+      "match": "Bruins vs Avalanche",
       "league": "NHL",
-      "time": "00:30 UTC",
+      "time": "01:00 UTC",
       "cote": 1.38,
       "score": 88.0,
       "status": "PÉPITE VALIDÉE (TIER 1)",
@@ -73,9 +73,51 @@
       "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
     },
     {
-      "match": "Mammoth vs Canadiens",
+      "match": "Oilers vs Sabres",
       "league": "NHL",
-      "time": "02:30 UTC",
+      "time": "01:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Kraken vs Stars",
+      "league": "NHL",
+      "time": "02:40 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Ducks vs Wild",
+      "league": "NHL",
+      "time": "03:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Kings vs Golden Knights",
+      "league": "NHL",
+      "time": "03:00 UTC",
       "cote": 1.38,
       "score": 88.0,
       "status": "PÉPITE VALIDÉE (TIER 1)",
@@ -146,48 +188,18 @@
   "calendar_j1": [
     {
       "league": "NHL",
-      "match": "Red Wings vs Flames",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Islanders vs Panthers",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Capitals vs Canucks",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Devils vs Sharks",
+      "match": "Canadiens vs Lightning",
       "time": "00:30 UTC"
     },
     {
       "league": "NHL",
-      "match": "Bruins vs Avalanche",
+      "match": "Blues vs Penguins",
       "time": "01:00 UTC"
     },
     {
       "league": "NHL",
-      "match": "Oilers vs Sabres",
-      "time": "01:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Kraken vs Stars",
-      "time": "02:40 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Ducks vs Wild",
-      "time": "03:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Kings vs Golden Knights",
-      "time": "03:00 UTC"
+      "match": "Mammoth vs Jets",
+      "time": "02:30 UTC"
     }
   ]
 }

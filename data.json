@@ -1,5 +1,5 @@
 {
-  "updated_at": "24/12/2026 20:10:19",
+  "updated_at": "25/12/2026 00:35:16",
   "total_scanned": 4,
   "results": [
     {
@@ -61,23 +61,58 @@
   ],
   "calendar_j1": [
     {
-      "league": "SHL",
-      "match": "Skellefteå AIK vs Luleå HF",
-      "time": "19:00 UTC"
+      "league": "NHL",
+      "match": "Panthers vs Lightning",
+      "time": "23:00 UTC"
     },
     {
-      "league": "Liiga",
-      "match": "Ilves vs Kärpät",
-      "time": "17:30 UTC"
+      "league": "NHL",
+      "match": "Bruins vs Islanders",
+      "time": "00:00 UTC"
     },
     {
-      "league": "DEL",
-      "match": "Red Bull München vs Kölner Haie",
-      "time": "19:30 UTC"
+      "league": "NHL",
+      "match": "Sabres vs Devils",
+      "time": "00:00 UTC"
     },
     {
-      "league": "AHL",
-      "match": "Calgary Wranglers vs Abbotsford Canucks",
+      "league": "NHL",
+      "match": "Canadiens vs Maple Leafs",
+      "time": "00:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Hurricanes vs Penguins",
+      "time": "00:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Predators vs Red Wings",
+      "time": "00:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Wild vs Jets",
+      "time": "00:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Capitals vs Blue Jackets",
+      "time": "01:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Flames vs Canucks",
+      "time": "03:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Kings vs Mammoth",
+      "time": "03:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Sharks vs Golden Knights",
       "time": "03:00 UTC"
     }
   ]

@@ -1,7 +1,161 @@
 {
-  "updated_at": "25/12/2026 20:01:50",
-  "total_scanned": 4,
+  "updated_at": "26/12/2026 00:26:35",
+  "total_scanned": 15,
   "results": [
+    {
+      "match": "Panthers vs Lightning",
+      "league": "NHL",
+      "time": "23:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Bruins vs Islanders",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Sabres vs Devils",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Canadiens vs Maple Leafs",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Hurricanes vs Penguins",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Predators vs Red Wings",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Wild vs Jets",
+      "league": "NHL",
+      "time": "00:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Capitals vs Blue Jackets",
+      "league": "NHL",
+      "time": "01:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Flames vs Canucks",
+      "league": "NHL",
+      "time": "03:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Kings vs Mammoth",
+      "league": "NHL",
+      "time": "03:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
+    {
+      "match": "Sharks vs Golden Knights",
+      "league": "NHL",
+      "time": "03:00 UTC",
+      "cote": 1.38,
+      "score": 88.0,
+      "status": "PÉPITE VALIDÉE (TIER 1)",
+      "motifs": [
+        "Indicateurs cliniques validés"
+      ],
+      "stake_pct": 15,
+      "gardien": "Titulaire confirmé",
+      "analyse": "Validation experte (NHL). Gardien partant (Titulaire confirmé) confirmé, dynamique xG positive, cote @1.38 conforme au corridor de rentabilité."
+    },
     {
       "match": "Färjestad BK vs Frölunda HC",
       "league": "SHL",
@@ -62,58 +216,38 @@
   "calendar_j1": [
     {
       "league": "NHL",
-      "match": "Panthers vs Lightning",
+      "match": "Blackhawks vs Flyers",
+      "time": "20:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Blues vs Rangers",
+      "time": "22:00 UTC"
+    },
+    {
+      "league": "NHL",
+      "match": "Blue Jackets vs Oilers",
       "time": "23:00 UTC"
     },
     {
       "league": "NHL",
-      "match": "Bruins vs Islanders",
+      "match": "Canadiens vs Stars",
       "time": "00:00 UTC"
     },
     {
       "league": "NHL",
-      "match": "Sabres vs Devils",
+      "match": "Devils vs Bruins",
       "time": "00:00 UTC"
     },
     {
       "league": "NHL",
-      "match": "Canadiens vs Maple Leafs",
+      "match": "Islanders vs Senators",
       "time": "00:00 UTC"
     },
     {
       "league": "NHL",
-      "match": "Hurricanes vs Penguins",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Predators vs Red Wings",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Wild vs Jets",
-      "time": "00:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Capitals vs Blue Jackets",
+      "match": "Ducks vs Avalanche",
       "time": "01:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Flames vs Canucks",
-      "time": "03:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Kings vs Mammoth",
-      "time": "03:00 UTC"
-    },
-    {
-      "league": "NHL",
-      "match": "Sharks vs Golden Knights",
-      "time": "03:00 UTC"
     }
   ]
 }
